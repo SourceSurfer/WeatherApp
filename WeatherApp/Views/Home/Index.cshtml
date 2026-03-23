@@ -1,0 +1,77 @@
+@{
+    ViewBag.Title = "Прогноз погоды";
+}
+
+<!-- Loading spinner -->
+<div id="loading" class="text-center" style="padding: 60px 0;">
+    <span class="glyphicon glyphicon-refresh spinning" style="font-size: 48px; color: #337ab7;"></span>
+    <p style="margin-top: 15px; font-size: 16px; color: #777;">Загрузка данных о погоде&hellip;</p>
+</div>
+
+<!-- Error block -->
+<div id="error-block" class="alert alert-danger text-center" style="display: none; margin-top: 30px;">
+    <span class="glyphicon glyphicon-exclamation-sign"></span>
+    <strong>Ошибка:</strong> <span id="error-message">Не удалось загрузить данные.</span>
+    <br /><br />
+    <button id="btn-retry" class="btn btn-primary">
+        <span class="glyphicon glyphicon-repeat"></span> Повторить запрос
+    </button>
+</div>
+
+<!-- Weather content (hidden until loaded) -->
+<div id="weather-content" style="display: none;">
+
+    <!-- ===== Current Weather ===== -->
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <h3 class="panel-title">
+                <span class="glyphicon glyphicon-home"></span>
+                Текущая погода — <span id="city-name">Москва</span>
+            </h3>
+        </div>
+        <div class="panel-body">
+            <div class="row">
+                <div class="col-sm-4 text-center">
+                    <img id="current-icon" src="" alt="weather" class="weather-icon-lg" />
+                    <h2 id="current-temp" class="temp-big"></h2>
+                </div>
+                <div class="col-sm-8">
+                    <table class="table table-condensed weather-details">
+                        <tr><td>Ощущается как</td><td id="current-feels"></td></tr>
+                        <tr><td>Состояние</td><td id="current-condition"></td></tr>
+                        <tr><td>Влажность</td><td id="current-humidity"></td></tr>
+                        <tr><td>Ветер</td><td id="current-wind"></td></tr>
+                        <tr><td>Давление</td><td id="current-pressure"></td></tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== Hourly Forecast ===== -->
+    <div class="panel panel-info">
+        <div class="panel-heading">
+            <h3 class="panel-title">
+                <span class="glyphicon glyphicon-time"></span>
+                Почасовой прогноз
+            </h3>
+        </div>
+        <div class="panel-body">
+            <div id="hourly-container" class="hourly-scroll"></div>
+        </div>
+    </div>
+
+    <!-- ===== 3-Day Forecast ===== -->
+    <div class="panel panel-success">
+        <div class="panel-heading">
+            <h3 class="panel-title">
+                <span class="glyphicon glyphicon-calendar"></span>
+                Прогноз на 3 дня
+            </h3>
+        </div>
+        <div class="panel-body">
+            <div id="forecast-container" class="row"></div>
+        </div>
+    </div>
+
+</div> <!-- /weather-content -->

@@ -1,0 +1,115 @@
+/* ============================================
+   WeatherApp — Custom Styles (Bootstrap 3)
+   ============================================ */
+
+body {
+    background-color: #ecf0f1;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* --- Loading spinner animation --- */
+.spinning {
+    animation: spin 1.2s linear infinite;
+}
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* --- Current weather --- */
+.weather-icon-lg {
+    width: 96px;
+    height: 96px;
+}
+.temp-big {
+    font-size: 52px;
+    font-weight: 300;
+    margin: 5px 0;
+}
+
+.weather-details td:first-child {
+    font-weight: 600;
+    color: #555;
+    width: 160px;
+}
+
+/* --- Hourly forecast horizontal scroll --- */
+.hourly-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 8px;
+    padding-bottom: 8px;
+}
+.hour-card {
+    flex: 0 0 90px;
+    text-align: center;
+    padding: 10px 6px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 13px;
+}
+.hour-card img {
+    width: 40px;
+    height: 40px;
+}
+.hour-card .hour-time {
+    font-weight: 600;
+    color: #337ab7;
+    margin-bottom: 4px;
+}
+
+.hour-card .hour-temp {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* --- 3-day forecast cards --- */
+.forecast-day-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.forecast-day-card .day-date {
+    font-size: 15px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+.forecast-day-card img {
+    width: 56px;
+    height: 56px;
+}
+.forecast-day-card .day-temp {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 6px 0;
+}
+
+.forecast-day-card .day-details {
+    font-size: 13px;
+    color: #777;
+    margin-top: 4px;
+}
+
+/* --- Panels --- */
+.panel-heading .panel-title .glyphicon {
+    margin-right: 6px;
+}
+
+/* --- Navbar brand --- */
+.navbar-brand .glyphicon {
+    margin-right: 6px;
+}
+
+/* --- Scrollbar styling for hourly --- */
+.hourly-scroll::-webkit-scrollbar {
+    height: 6px;
+}
+.hourly-scroll::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 3px;
+}

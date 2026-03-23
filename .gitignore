@@ -1,0 +1,29 @@
+## .NET Framework
+bin/
+obj/
+packages/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vs/
+.vs/
+
+## NuGet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## IDE
+.idea/
+*.resharper
+_ReSharper*/
